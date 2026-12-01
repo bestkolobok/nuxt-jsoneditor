@@ -1,3 +1,10 @@
+## [2.1.2](https://github.com/bestkolobok/nuxt-jsoneditor/compare/v2.1.1...v2.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* add package description for npm ([929a58b](https://github.com/bestkolobok/nuxt-jsoneditor/commit/929a58b6e216e4d178131b8e69a0a3fa2c354b6b))
+
 ## [2.1.1](https://github.com/bestkolobok/nuxt-jsoneditor/compare/v2.1.0...v2.1.1) (2026-11-23)
 
 

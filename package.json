@@ -1,6 +1,6 @@
 {
   "name": "nuxt-jsoneditor",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Nuxt module with a JSON editor component (tree, text and table modes), based on vue3-ts-jsoneditor",
   "author": {
     "name": "Alex Guzey",
