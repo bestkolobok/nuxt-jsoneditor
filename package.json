@@ -28,7 +28,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/bestkolobok/nuxt-jsoneditor.git"
+    "url": "git+https://github.com/bestkolobok/nuxt-jsoneditor.git"
   },
   "bugs": {
     "url": "https://github.com/bestkolobok/nuxt-jsoneditor/issues"
